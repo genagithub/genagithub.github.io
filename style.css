@@ -126,6 +126,7 @@ a{
     font-weight: bold;
     color: white;
     width: 95%;
+    margin: 0;
     text-decoration: none;
     text-shadow: 2px 2px 4px black;
 }
