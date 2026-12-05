@@ -34,7 +34,6 @@ h1{
     -webkit-background-clip: text;
 }
 h2{
-    width: 90%;
     font-size: 1em;
     font-family: 'Arial Black', sans-serif;
     color: white;
@@ -126,7 +125,7 @@ a{
     font-weight: bold;
     color: white;
     margin-left: 42.5%;
-    width: 15%;
+    width: 95%;
     text-decoration: none;
     text-shadow: 2px 2px 4px black
 }
