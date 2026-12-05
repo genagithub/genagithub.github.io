@@ -121,13 +121,13 @@ h2{
 }
 
 a{
-    border: 1px solid red;
     font-size: 2em;
     font-family: sans-serif;
     font-weight: bold;
     color: white;
     width: 30%;
     margin: 0;
+    text-align: center;
     text-decoration: none;
     text-shadow: 2px 2px 4px black;
 }
