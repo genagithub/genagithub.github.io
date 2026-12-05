@@ -120,6 +120,7 @@ h2{
 }
 
 a{
+    border: 1px solid red;
     font-size: 2em;
     font-family: sans-serif;
     font-weight: bold;
