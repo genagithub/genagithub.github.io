@@ -27,8 +27,7 @@ h1{
     font-family: 'Arial Black', sans-serif;
     color: white;
     text-shadow: 2px 2px 2px black;
-    margin-top: 5px;
-    margin-bottom: 0;
+    margin: 5px 0 0 0;
     text-transform: uppercase;
     letter-spacing: -2px;
     -webkit-background-clip: text;
@@ -38,7 +37,7 @@ h2{
     font-family: 'Arial Black', sans-serif;
     color: white;
     text-shadow: 2px 2px 2px black;
-    margin-top: 5px;
+    margin: 5px 0 0 0;
     text-transform: uppercase;
     letter-spacing: -2px;
     -webkit-background-clip: text;
