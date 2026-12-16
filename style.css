@@ -100,6 +100,7 @@ h2{
         rgba(0,0,0,0.5)
     ),
     url(proyecto_4.png);
+    background-size: 99.96% 100%;
 }
 .pro:nth-child(5){
         background-image: linear-gradient(
